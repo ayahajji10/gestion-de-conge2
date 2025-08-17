@@ -1,0 +1,21 @@
+{
+  "name": "gestion-conge-app",
+  "version": "1.0.0",
+  "description": "Application monolithique de gestion de congés",
+  "main": "backend/dist/server.js",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build && cd ../backend && npm run build",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "clean": "rimraf backend/dist frontend/build backend/node_modules frontend/node_modules node_modules"
+  },
+  "keywords": ["congés", "gestion", "monolithique", "react", "nodejs"],
+  "author": "Saad Zahir",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "rimraf": "^5.0.5"
+  }
+} 
